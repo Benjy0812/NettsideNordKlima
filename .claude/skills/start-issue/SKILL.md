@@ -45,10 +45,14 @@ add them to this issue's scope.
 Keep it to this shape:
 
 - **Goal** — one sentence, plain words.
-- **Branch** — the issue's `gitBranchName` from Linear. Create it only
-  after the user says yes, and never on top of uncommitted work: check
-  `git status --short` first. If anything is modified, offer `smart-commit`
-  or staying on the current branch; never stash or reset.
+- **Size** — list the files the full change will touch (from steps 2 and
+  3), not only the first step. Big means 3 or more files. Otherwise it is
+  small, and the work stays on `main`.
+- **Branch** — only for a big change. Give the issue's `gitBranchName`
+  from Linear. Create it only after the user says yes, and never on top of
+  uncommitted work: check `git status --short` first. If anything is
+  modified, offer `smart-commit` or staying on the current branch; never
+  stash or reset. For a small change, leave this line out.
 - **Smallest first step** — one edit, with `file:line`.
 - **Done when** — the observable check from the issue's acceptance
   criteria, or one you propose.
