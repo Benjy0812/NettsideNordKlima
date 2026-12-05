@@ -47,9 +47,10 @@ Show your plan from step 1 next to theirs. For each line, say what
 matches and what they missed, with `file:line` evidence. Be direct; do
 not praise. If their plan is better, say so and use it.
 
-Give the branch name (`gitBranchName`). The user creates it with
-`git switch -c <name>`. Check `git status --short` first. If work is
-uncommitted, offer `smart-commit` or staying on the current branch. Never
-stash or reset.
+Give the Size line from your plan. For a small change, the work stays on
+`main`; give no branch. For a big change, give the branch name
+(`gitBranchName`). The user creates it with `git switch -c <name>`. Check
+`git status --short` first. If work is uncommitted, offer `smart-commit`
+or staying on the current branch. Never stash or reset.
 
 Then stop. The user types the code under `learn-by-doing` rules.
