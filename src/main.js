@@ -56,14 +56,13 @@ async function getWeather() {
     errorCard.hidden = false
     if (err?.message === 'NetworkError') {
       errorCard.textContent = 'Sjekk nettverk'
+    } else if (err?.message === 'Failed to get location') {
+      errorCard.textContent = 'Kunne ikke søke opp stedet'
+    } else if (err?.message === 'Failed to fetch weather') {
+      errorCard.textContent = 'Kunne ikke hente været'
     } else {
       errorCard.textContent = 'Noe gikk galt. Prøv igjen'
-      if (
-        err?.message !== 'Failed to get location' &&
-        err?.message !== 'Failed to fetch weather'
-      ) {
-        console.error(err)
-      }
+      console.error(err)
     }
   } finally {
     const remaining = Math.max(0, 1000 - (Date.now() - startedAt))
